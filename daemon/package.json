@@ -20,14 +20,14 @@
   },
   "dependencies": {
     "dockerode": "^5.0.1",
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   },
   "optionalDependencies": {
-    "@homebridge/node-pty-prebuilt-multiarch": "^0.14.1"
+    "@homebridge/node-pty-prebuilt-multiarch": "^0.15.0"
   },
   "devDependencies": {
     "@types/dockerode": "^4.0.2",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/ws": "^8.18.2",
     "tsx": "^4.23.15",
     "typescript": "^5"
